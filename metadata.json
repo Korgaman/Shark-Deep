@@ -1,0 +1,6 @@
+{
+  "name": "Shark Deep",
+  "description": "Plataforma de relatórios de tráfego pago baseada em nichos de mercado com análise de risco por IA e integrador de CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
